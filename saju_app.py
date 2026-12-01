@@ -1322,9 +1322,9 @@ def main():
     if last:
         st.caption(f"🕘 최근 입력 대상자: {last.get('label', '')}")
     d_date = (datetime.date(last['year'], last['month'], last['day']) if last
-              else datetime.date(1990, 5, 15))
+              else datetime.date(1990, 1, 1))
     d_time = (datetime.time(last.get('hour', 14), last.get('minute', 0)) if last
-              else datetime.time(14, 0))
+              else datetime.time(12, 0))
     d_cal_idx = ["양력", "음력"].index(last['cal']) if last else 0
     d_gender_idx = ["남성", "여성"].index(last['gender']) if last else 0
     d_unknown = bool(last.get('time_unknown')) if last else False
